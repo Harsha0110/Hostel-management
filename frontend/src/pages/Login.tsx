@@ -56,7 +56,7 @@ const Login: React.FC = () => {
             className="w-80 h-80 mb-8"
           />
           <h1 className="text-4xl font-bold text-white text-center mb-4">
-            Welcome to CampusHaven
+            Welcome to CampusHaven!
           </h1>
           <p className="text-xl text-blue-100 text-center max-w-md">
             Your Home Away From Home - Experience comfortable living with modern amenities and a supportive community.
