@@ -1,0 +1,11 @@
+<svg width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+  <rect width="240" height="240" rx="48" fill="#007bff"/>
+  <g transform="scale(2) translate(0,0)">
+    <rect x="30" y="60" width="60" height="30" rx="6" fill="#fff"/>
+    <polygon points="60,30 30,60 90,60" fill="#fff"/>
+    <rect x="50" y="75" width="20" height="15" rx="2" fill="#007bff"/>
+    <circle cx="60" cy="85" r="2" fill="#fff"/>
+  </g>
+  <text x="120" y="40" font-size="28" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-weight="bold">CampusHaven</text>
+  <text x="120" y="205" font-size="16" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif">Your Home Away From Home</text>
+</svg>
