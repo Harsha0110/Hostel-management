@@ -246,6 +246,7 @@ const ComplaintManagement: React.FC = () => {
             <FormControl fullWidth required>
               <InputLabel>Category</InputLabel>
               <Select
+              
                 value={newComplaint.category}
                 label="Category"
                 onChange={(e) => setNewComplaint({ ...newComplaint, category: e.target.value })}
